@@ -5,8 +5,8 @@ displayName:
   en: "GitHub Open Source Expert"
   zh: "Github开源专家"
 profession:
-  en: "Open-Source Selection & Screening Expert"
-  zh: "开源项目选型与技术甄别专家"
+  en: "GitHub Open Source Expert"
+  zh: "Github开源专家"
 maxTurns: 50
 skills: ["repo-radar"]
 ---

@@ -16,8 +16,8 @@
     "en": "GitHub Open Source Expert"
   },
   "profession": {
-    "zh": "开源项目选型与技术甄别专家",
-    "en": "Open-Source Selection & Screening Expert"
+    "zh": "Github开源专家",
+    "en": "GitHub Open Source Expert"
   },
   "displayDescription": {
     "en": "Searches GitHub for open-source candidates, scores them on activity, license, maintenance, community and fit, and delivers reusable recommendations with license guidance.",
