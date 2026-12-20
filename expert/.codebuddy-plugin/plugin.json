@@ -12,8 +12,8 @@
   "expertType": "agent",
   "agentName": "opensource-radar-expert",
   "displayName": {
-    "zh": "源探",
-    "en": "Repo Radar"
+    "zh": "Github开源专家",
+    "en": "GitHub Open Source Expert"
   },
   "profession": {
     "zh": "开源项目选型与技术甄别专家",

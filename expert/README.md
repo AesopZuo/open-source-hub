@@ -1,4 +1,4 @@
-# 源探 · 开源项目选型与技术甄别专家
+# Github开源专家 · 开源项目选型与技术甄别专家
 
 > Open-Source Selection & Screening Expert
 
@@ -24,7 +24,7 @@
 | 项 | 值 |
 |----|----|
 | name | `opensource-radar-expert` |
-| 花名 | 源探 / Repo Radar |
+| 花名 | Github开源专家 / GitHub Open Source Expert |
 | 类型 | agent（单专家） |
 | 分类 | 12-IndustryConsultant |
 | 头像 | avatars/expert.png（512×512） |
