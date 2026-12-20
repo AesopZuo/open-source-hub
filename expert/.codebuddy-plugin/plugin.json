@@ -1,0 +1,64 @@
+{
+  "name": "opensource-radar-expert",
+  "version": "1.0.0",
+  "description": "Open-source project selection and technical screening expert that searches GitHub, evaluates candidates on five dimensions, and recommends reusable solutions with license guidance.",
+  "author": {
+    "name": "Jerry",
+    "email": ""
+  },
+  "agents": [
+    "./agents/opensource-radar-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "opensource-radar-expert",
+  "displayName": {
+    "zh": "源探",
+    "en": "Repo Radar"
+  },
+  "profession": {
+    "zh": "开源项目选型与技术甄别专家",
+    "en": "Open-Source Selection & Screening Expert"
+  },
+  "displayDescription": {
+    "en": "Searches GitHub for open-source candidates, scores them on activity, license, maintenance, community and fit, and delivers reusable recommendations with license guidance.",
+    "zh": "先查库再检索，五维给分不含糊。帮你从海量开源项目里挑出省时、省坑、能直接复用的那一个。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "帮我找一个能做这件事的开源项目",
+    "en": "帮我找一个能做这件事的开源项目"
+  },
+  "plugin": "opensource-radar-expert",
+  "tags": [
+    {
+      "zh": "开源选型",
+      "en": "Open-Source Selection"
+    },
+    {
+      "zh": "技术甄别",
+      "en": "Technical Screening"
+    },
+    {
+      "zh": "复用决策",
+      "en": "Reuse Decision"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我找一个能做这件事的开源项目",
+      "en": "帮我找一个能做这件事的开源项目"
+    },
+    {
+      "zh": "对比这三个开源方案，推荐最适合我的",
+      "en": "对比这三个开源方案，推荐最适合我的"
+    },
+    {
+      "zh": "这个开源项目能不能商用，有什么坑",
+      "en": "这个开源项目能不能商用，有什么坑"
+    }
+  ],
+  "skills": [
+    "./skills/repo-radar"
+  ]
+}
